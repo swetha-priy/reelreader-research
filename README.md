@@ -67,6 +67,6 @@ Dataset: [Large Movie Review Dataset, Maas et al. (2011)](https://ai.stanford.ed
 
 ## Website UI
 
-After training, run `.\.venv\Scripts\python.exe web.py` from this folder. Open http://127.0.0.1:8000 to classify reviews using your saved TensorFlow model.
+After training, run `.\.venv\Scripts\python.exe web.py` from this folder. https://reelreader-research-9kniry8dsdwemjddvrpbur.streamlit.app/ to classify reviews using your saved TensorFlow model.
 
 Select English, తెలుగు (Telugu), हिन्दी (Hindi), or automatic language detection above the review. Sample buttons use the selected language. Type Telugu and Hindi in their native scripts or in English letters. These languages use an in-browser phrase-based preview, including in the local app. English uses the saved LSTM when the local model server is running.
