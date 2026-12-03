@@ -1,0 +1,26 @@
+{
+  "en": [
+    ["The acting was good.", "The acting was not good."],
+    ["The plot wasn't boring.", "The plot was boring."],
+    ["I enjoyed the ending.", "I didn't enjoy the ending."],
+    ["The direction was excellent.", "The direction was anything but excellent."],
+    ["The story never gets dull.", "The story gets dull."],
+    ["The film is worth watching.", "The film is hardly worth watching."]
+  ],
+  "te": [
+    ["సినిమా బాగుంది.", "సినిమా బాగోలేదు."],
+    ["కథ నచ్చింది.", "కథ నచ్చలేదు."],
+    ["నటన అద్భుతంగా ఉంది.", "నటన అద్భుతంగా లేదు."],
+    ["సినిమా బోరింగ్ కాదు.", "సినిమా బోరింగ్."],
+    ["పాటలు బాగున్నాయి.", "పాటలు బాగాలేవు."],
+    ["కథ ఆకట్టుకుంది.", "కథ ఆకట్టుకోలేదు."]
+  ],
+  "hi": [
+    ["कहानी अच्छी लगी।", "कहानी अच्छी नहीं लगी।"],
+    ["अभिनय शानदार था।", "अभिनय शानदार नहीं था।"],
+    ["फिल्म पसंद आई।", "फिल्म पसंद नहीं आई।"],
+    ["कहानी उबाऊ नहीं थी।", "कहानी उबाऊ थी।"],
+    ["संगीत अच्छा था।", "संगीत अच्छा नहीं था।"],
+    ["अंत ने दिल जीत लिया।", "अंत ने दिल नहीं जीता।"]
+  ]
+}

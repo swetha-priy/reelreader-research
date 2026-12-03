@@ -1,0 +1,12 @@
+
+.reelreader-env/
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+.reelreader-env/
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
