@@ -1,5 +1,7 @@
 # Run Reelreader on Streamlit
 
+[Open the live Reelreader demo](https://reelreader-research-9kniry8dsdwemjddvrpbur.streamlit.app/)
+
 Run in the extracted repository root with Python 3.11:
 
 ```powershell
